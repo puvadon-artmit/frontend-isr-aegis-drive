@@ -1,0 +1,5 @@
+.no-drag {
+    user-select: none; 
+    pointer-events: none; 
+  }
+  

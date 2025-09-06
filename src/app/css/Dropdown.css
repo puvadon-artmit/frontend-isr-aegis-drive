@@ -1,0 +1,30 @@
+
+.dropdown-menu {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    margin-top: 0.5rem;
+    width: 12rem; 
+    background-color: #1f2937; 
+    border-radius: 0.5rem; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    z-index: 50; 
+  }
+  
+  .dropdown-menu a {
+    display: block;
+    padding: 0.5rem 1rem; 
+    color: white; 
+    text-decoration: none;
+  }
+  
+  .dropdown-menu a:hover {
+    background-color: #4b5563; 
+  }
+
+  .dropdown-active {
+    border-bottom: 2px solid white;
+  }
+  
+  
+  

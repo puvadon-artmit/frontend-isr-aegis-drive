@@ -1,0 +1,23 @@
+@keyframes fall {
+    0% {
+        transform: translateY(2vh) rotate(0deg); 
+        opacity: 1;
+    }
+    70% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg); 
+        opacity: 0;
+    }
+}
+
+  
+  .falling-star {
+    font-size: 1.5rem; 
+    color: #ffd700;
+    animation: fall 3s linear infinite; 
+    opacity: 0.8; 
+    position: absolute; 
+  }
+  

@@ -1,0 +1,13 @@
+@keyframes blink {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.1);
+    }
+  }
+  
+  .blink-animation {
+    animation: blink 1s infinite;
+  }
+  

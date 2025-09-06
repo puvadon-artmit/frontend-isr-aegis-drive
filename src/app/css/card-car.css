@@ -1,0 +1,127 @@
+.card-car {
+    width: 370px;
+    height: 270px;
+    background: #ffffff;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 15px;
+    transition: all 0.5s ease;
+    border: 2px solid #d3d3d3;
+    opacity: 10;
+  }
+  
+  .card-car::before {
+    content: '';
+    position: absolute;
+    width: 0px;
+    height: 60px;
+    border-left: 30px solid #888888;
+    border-right: 30px solid #00213B;
+    border-bottom: 10px solid transparent;
+    top: -10px;
+    right: 10px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 8px;
+    text-transform: uppercase;
+    transition: all 0.5s ease;
+  }
+  
+  .svg-icon {
+    width: 5em;
+    height: 5em;
+    fill: #3A486F;
+  }
+  
+  .svgContainer {
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .svgContainer svg {
+    position: absolute;
+    overflow: visible;
+  }
+  
+  .wheel {
+    width: 1em;
+    height: 1em;
+    padding: 1px;
+    border: 3px solid #3A486F;
+    border-radius: 50%;
+    transition: all 0.5s ease;
+    transform: scale(1) rotate(0deg);
+  }
+  
+  .car {
+    transition: all .4s ease-in;
+    transform: translate(0, 0) scale(1.2);
+  }
+  
+  .card-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    text-align: center;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .card-car span {
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  
+  .card-info p {
+    color: #3A486F;
+    font-weight: 600;
+  }
+  
+  .card-car:hover {
+    box-shadow: 10px 10px 15px 0px rgb(210, 211, 215);
+  }
+  
+  .card-car:hover .car {
+    transform: translate(-160px, -45px) scale(1.2); 
+    margin-bottom: 20px;
+  }
+  
+  .card-car:hover .eyehole {
+    transform: scale(1);
+  }
+  
+  @keyframes spin {
+    0% {
+      transform: scale(1.8) rotate(0deg);
+    }
+    100% {
+      transform: scale(1.8) rotate(360deg);
+    }
+  }
+  
+  .card-car:hover .wheel {
+    animation: spin 1s infinite linear;
+    width: 2em;
+    height: 2em;
+  }
+  
+  .challengeButton:hover {
+    background-color: #3A486F;
+  }
+  
+  .card-car:hover::before {
+    border-left: 30px solid #182445;
+    border-right: 30px solid #182445;
+    border-bottom: 10px solid transparent;
+    top: -15px;
+  }
+  

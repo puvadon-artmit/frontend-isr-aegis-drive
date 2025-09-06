@@ -1,0 +1,55 @@
+"use client";
+import { useState, useEffect } from "react";
+import { IntlProvider } from "react-intl";
+import Navbar from "../../components/Nevbar";
+import nev_en from "../../../../public/locales/en/nevbar.json";
+import nev_th from "../../../../public/locales/th/nevbar.json";
+import messages_en from "../../../../public/locales/en/common.json";
+import messages_th from "../../../../public/locales/th/common.json";
+import Header_Electric_Car from "./Header_Electric_Car";
+import Container from '@mui/material/Container';
+import Select_brand from "./Select_brand";
+import { Provider } from 'react-redux'
+import  store  from '../../store/store';
+
+import Footer from "../../components/Footer";
+
+const messages = {
+  en: { ...messages_en, ...nev_en },
+  th: { ...messages_th, ...nev_th },
+};
+
+export default function Page() {
+  const [locale, setLocale] = useState<"en" | "th" | null>(null);
+
+  useEffect(() => {
+    const savedLocale = localStorage.getItem("locale") as "en" | "th";
+    if (savedLocale) {
+      setLocale(savedLocale);
+    } else {
+      setLocale("th");
+    }
+  }, []);
+
+  return (
+    locale && (
+      <IntlProvider locale={locale} messages={messages[locale]}>
+         <Provider store={store}>
+        <Container maxWidth="md">
+        <Navbar />
+        <Header_Electric_Car />
+        </Container>
+
+        <div className="bg-gradient-to-b from-[#02345d] to-[#21619d] h-auto mt-10 py-8">
+          <Select_brand/>
+        </div>
+
+
+        <div className="mt-16 sm:mt-24 md:mt-32 lg:mt-48">
+          <Footer />
+        </div>
+        </Provider>
+      </IntlProvider>
+    )
+  );
+}

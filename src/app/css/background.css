@@ -1,0 +1,6 @@
+/* styles.css */
+.no-drag {
+    user-select: none; /* ไม่ให้เลือก */
+    pointer-events: none; /* ไม่ให้คลิกหรือลาก */
+  }
+  

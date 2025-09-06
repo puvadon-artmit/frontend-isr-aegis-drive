@@ -1,0 +1,23 @@
+.carousel-image {
+    width: 100%;
+    height: auto;
+  }
+  
+  @media (max-width: 768px) {
+    .carousel-image {
+      width: 100%;
+      height: 500px; /* ความสูงของภาพเมื่อดูบนมือถือ */
+      object-fit: cover; /* ปรับให้ภาพเต็มขนาดโดยไม่ผิดสัดส่วน */
+    }
+  }
+  
+  @media (min-width: 769px) {
+    .carousel-image {
+      width: 100%;
+      height: 600px; /* ความสูงของภาพเมื่อดูบนคอมพิวเตอร์เดสก์ท็อป */
+      object-fit: cover; /* ปรับให้ภาพเต็มขนาดโดยไม่ผิดสัดส่วน */
+    }
+  }
+  
+
+  
